@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+facenet-pytorch
+torch
+opencv-python
+numpy
+pillow
+pandas
+beautifulsoup4
+requests
